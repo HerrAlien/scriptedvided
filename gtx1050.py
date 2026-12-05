@@ -9,7 +9,7 @@ configs = { "defaultAudioFile" : "gtx1050.ogg",\
 "outputFile" : "gtx1050.mp4", \
 "textOpts" : {"fontcolor" : "White", "boxcolor" : "#00800080"},\
 "episodes" : [],\
-"youtube" : {"title" : "", \
+"youtube" : {"title" : "GTX 1050", \
 "description" : '''''',\
 "links" : '''
 Track: Bliss Of Heaven - SOMM [Audio Library Release]
@@ -191,6 +191,7 @@ configs["episodes"].append( { "title": "Fortnite - both",\
 configs["episodes"].append(  { "title": "Control",\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "" ), "padAudio" : 0.05 },\
 "overlay" : {"benchmark" : {"settings" : "1920x1080, high settings" } },\
+"video" : {"file":"rx580_Control_DX11_2024_07_27_22_47_25_351-converted.mp4"}\
 })
 
 configs["episodes"].append( { "title": "Control - both",\
@@ -202,8 +203,8 @@ configs["episodes"].append( { "title": "Control - both",\
 
 configs["episodes"].append( { "title": "Doom Eternal ",\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "" ), "padAudio" : 0.05 },\
+"video" : "gtx1050-doometernal.mkv",\
 "overlay" : {"benchmark" : {"settings" : "1920x1080, low settings", } }, \
-"video" : "rx570-DoomEternal.mkv"
 })
 
 configs["episodes"].append( { "title": "Doom - both",\
@@ -222,7 +223,7 @@ scriptedvided.addEpisodeWithTextOverlay(episodes, { "title": "Apex Legends",\
               scriptedvided.r6sText(' ' , -1 , -1  ),\
               scriptedvided.r6sText(' ' , -1 , -1  ),\
 ]}, \
-"video" : "rx570-apexlegends.mkv"\
+"video" : "gtx1050-apexlegends.mkv"\
 })
 
 configs["episodes"].append( { "title": "Apex - both",\
@@ -232,27 +233,22 @@ configs["episodes"].append( { "title": "Apex - both",\
 "video" : {"file":"stock-ApexLegends-1080p-low.mkv"},\
 })
 
-configs["episodes"].append( { "title": "Far Cry 6",\
-"audio" : {"timestamps" : (scriptedvided.nextTS(configs), "" ), "padAudio" : 0.05 },\
-"overlay" : {"benchmark" : {"settings" : "1920x1080, ultra settings", } }, \
-})
-
-configs["episodes"].append( { "title": "FC6 - both",\
-"audio" : {"timestamps" : (scriptedvided.nextTS(configs), "" ), "padAudio" : 0.05 },\
-"isChapter" : False,\
-"overlay" : { "image" : {"file" : "Far Cry 6.png"} }, \
-"video" : {"file":"FarCry6Trial_ultra.mp4"},\
-})
-
 configs["episodes"].append({ "title": "Overwatch 2",\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "" ), "padAudio" : 0.05 },\
 "overlay" : { "image" : {"file" : "Overwatch 2.png"} }, \
 })
 
+configs["episodes"].append( { "title": "Overwatch - both",\
+"audio" : {"timestamps" : (scriptedvided.nextTS(configs), "" ), "padAudio" : 0.05 },\
+"isChapter" : False,\
+"overlay" : { "image" : {"file" : "Overwatch2.png"} }, \
+"video" : {"file":""},\
+})
+
 configs["episodes"].append(  { "title": "RE4",\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "" ), "padAudio" : 0.05 },\
 "overlay" : {"benchmark" : {"settings" : "1920x1080, balanced preset", } }, \
-"video" : "rx570-RE4.mkv"\
+"video" : "gtx1050-re4.mkv"\
 })
 
 configs["episodes"].append( { "title": "re4 - both",\
@@ -265,7 +261,7 @@ configs["episodes"].append( { "title": "re4 - both",\
 configs["episodes"].append( { "title": "Counter-Strike 2",\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "" ), "padAudio" : 0.05 },\
 "overlay" : {"benchmark" : {"settings" : "1920x1080, medium settings, no FSR", } }, \
-"video":"RX570-cs2.mkv"\
+"video":"gtx1050-cs2.mkv"\
 })
 
 configs["episodes"].append( { "title": "CS2 - both",\
@@ -291,40 +287,6 @@ configs["episodes"].append( { "title": "BL3 - both",\
 "overlay" : { "image" : {"file" : "Borderlands 3.png"} }, \
 })
 
-scriptedvided.addEpisodeWithTextOverlay(episodes, { "title": "Robocop",\
-"audio" : {"timestamps" : (scriptedvided.nextTS(configs), "" ), "padAudio" : 0.05 },\
-"overlay" : { \
-    "text" : [ sv_ffutils.ffmpegSafeString("Low settings"),\
-               scriptedvided.r6sText(' ' , -1 , -1  ),\
-               scriptedvided.r6sText(' ' , -1 , -1  ),\
-]}, \
-})
-
-configs["episodes"].append( { "title": "Robocop - both",\
-"audio" : {"timestamps" : (scriptedvided.nextTS(configs), "" ), "padAudio" : 0.05 },\
-"isChapter" : False,\
-"overlay" : { "image" : {"file" : "Robocop_ Rogue City.png"} }, \
-"video" : {"file":"RoboCop-Win64-Shipping_2025_02_24_23_28_48_260.mp4"},\
-})
-
-scriptedvided.addEpisodeWithTextOverlay(episodes, { "title": "The Finals",\
-"audio" : {"timestamps" : (scriptedvided.nextTS(configs), "" ), "padAudio" : 0.05 },\
-"overlay" : { \
-    "text" : [sv_ffutils.ffmpegSafeString("low settings"),\
-              scriptedvided.r6sText(' ' , -1 , -1  ),\
-              scriptedvided.r6sText(' ' , -1 , -1  ),\
-              scriptedvided.r6sText(' ' , -1 , -1  ),\
-]}, \
-"video" : "rx570-TheFinals.mkv"\
-})
-
-configs["episodes"].append( { "title": "Finals - both",\
-"audio" : {"timestamps" : (scriptedvided.nextTS(configs), "" ), "padAudio" : 0.05 },\
-"isChapter" : False,\
-"overlay" : { "image" : {"file" : "The Finals.png"} }, \
-"video" : {"file":"Discovery_2025_03_15_22_55_07_819.mp4"},\
-})
-
 #redo and specify a smoother video
 configs["episodes"].append( { "title": "Shadow of the Tomb Raider",\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "" ), "padAudio" : 0.05 },\
@@ -339,6 +301,23 @@ configs["episodes"].append( { "title": "sottr - both",\
 "overlay" : { "image" : {"file" : "Shadow of the Tomb Raider.png"} }, \
 })
 
+scriptedvided.addEpisodeWithTextOverlay(episodes, { "title": "The Finals",\
+"audio" : {"timestamps" : (scriptedvided.nextTS(configs), "" ), "padAudio" : 0.05 },\
+"overlay" : { \
+    "text" : [sv_ffutils.ffmpegSafeString("low settings"),\
+              scriptedvided.r6sText(' ' , -1 , -1  ),\
+              scriptedvided.r6sText(' ' , -1 , -1  ),\
+              scriptedvided.r6sText(' ' , -1 , -1  ),\
+]}, \
+"video" : "gtx1050-thefinals-900p.mkv"\
+})
+
+configs["episodes"].append( { "title": "Finals - both",\
+"audio" : {"timestamps" : (scriptedvided.nextTS(configs), "" ), "padAudio" : 0.05 },\
+"isChapter" : False,\
+"overlay" : { "image" : {"file" : "The Finals.png"} }, \
+"video" : {"file":"Discovery_2025_03_15_22_55_07_819.mp4"},\
+})
 
 ####################### end of gaming section ###############################
 
@@ -353,7 +332,7 @@ configs["episodes"].append(\
 
 # mybe breel with 570 and the bar gaph?
 configs["episodes"].append(\
-{ "title": "More RAM - Apex",\
+{ "title": "pricing 1",\
 "isChapter" : False,\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "" ),  "volume" : 0.999, "padAudio" : 0.05 },\
 "video" : {"file":"stock-ApexLegends-1080p-low.mkv"},\
@@ -362,7 +341,7 @@ configs["episodes"].append(\
 
 # mybe breel with 1060 3G and the bar gaph?
 configs["episodes"].append(\
-{ "title": "No need for RAM - CS2",\
+{ "title": "only if gaming on the side ",\
 "isChapter" : False,\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "" ),  "volume" : 0.999, "padAudio" : 0.05 },\
 "video" : {"file":"stock-cs2-1080p-low.mkv"},\
@@ -371,39 +350,11 @@ configs["episodes"].append(\
 
 # breel with both, and each with an overlay for what games they play best
 configs["episodes"].append(\
-{ "title": "Chose based on games",\
+{ "title": "GTX 670",\
 "isChapter" : False,\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "" ),  "volume" : 0.999, "padAudio" : 0.05 },\
 "video" : {"file":"breel_gtx1060_3G_RX570_2_barred.mp4"},\
 "overlay" : { "image" : {"file" : "rx570_gamesOverlays.png"} }, \
-})
-
-configs["episodes"].append(\
-{ "title": "OLX pricing single card breel",\
-"isChapter" : False,\
-"audio" : {"timestamps" : (scriptedvided.nextTS(configs), "" ),  "volume" : 0.999, "padAudio" : 0.05 },\
-"video" : {"file":"breel_autumn_RX570.mp4"},\
-})
-
-configs["episodes"].append(\
-{ "title": "One extra GB worth the price",\
-"isChapter" : False,\
-"audio" : {"timestamps" : (scriptedvided.nextTS(configs), "" ),  "volume" : 0.999, "padAudio" : 0.05 },\
-"video" : {"file":"olx-rx570-gtx1060_3G.mkv"},\
-})
-
-configs["episodes"].append(\
-{ "title": "Risky Polaris",\
-"isChapter" : False,\
-"audio" : {"timestamps" : (scriptedvided.nextTS(configs), "" ),  "volume" : 0.999, "padAudio" : 0.05 },\
-"video" : {"file":"mining-rigs.mkv", "start" : "00:32"},\
-})
-
-configs["episodes"].append(\
-{ "title": "Second recommendation",\
-"isChapter" : False,\
-"audio" : {"timestamps" : (scriptedvided.nextTS(configs), "" ),  "volume" : 0.999, "padAudio" : 0.05 },\
-"video" : {"file":"breel_gtx1060_3G_RX570_barred.mp4"},\
 })
 
 configs["episodes"].append(\
