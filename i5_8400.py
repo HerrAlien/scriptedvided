@@ -67,7 +67,7 @@ Free Download / Stream: https://alplus.io/inspired
 configs["episodes"].append(\
 { "title": "What is stagnation",\
 "audio" : {"timestamps" : ("00:00", "00:12"), "volume" : 0.999, "padAudio" : 0.05 },\
-"video" : {"file" : "breel_i5-8400_inHand_barred.mp4"},\
+"video" : {"file" : "better_intro_noBox.mp4"},\
 })
 
 configs["episodes"].append(\
