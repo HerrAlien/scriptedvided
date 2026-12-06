@@ -327,7 +327,7 @@ scriptedvided.addEpisodeWithTextOverlay(episodes, { "title": "The Finals",\
 })
 
 configs["episodes"].append( { "title": "Finals - both",\
-"audio" : {"timestamps" : (scriptedvided.nextTS(configs), "04:11.5" ), "padAudio" : 0.05 },\
+"audio" : {"timestamps" : (scriptedvided.nextTS(configs), "07:11.5" ), "padAudio" : 0.05 },\
 "isChapter" : False,\
 "overlay" : { "image" : {"file" : "The Finals.png"} }, \
 "video" : "gtx1050-thefinals-900p.mkv"\
