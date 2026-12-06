@@ -261,7 +261,7 @@ scriptedvided.addEpisodeWithTextOverlay(episodes, { "title": "Overwatch 2",\
 configs["episodes"].append( { "title": "Overwatch - both",\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "05:00.4" ), "padAudio" : 0.05 },\
 "isChapter" : False,\
-"overlay" : { "image" : {"file" : "Overwatch2.png"} }, \
+"overlay" : { "image" : {"file" : "Overwatch 2.png"} }, \
 "video" : {"file":"stock_Overwatch2_training.mp4"},\
 })
 
