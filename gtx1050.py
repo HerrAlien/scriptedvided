@@ -84,7 +84,7 @@ configs["episodes"].append( { "title": "both cards broll",\
 # both GPUZ
 configs["episodes"].append( { "title": "The GPUs",\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "00:46" ), "volume" : 0.999, "padAudio" : 0.05 },\
-"video" : {"file":"both gpuz"},\
+"video" : {"file":"gtx1050_rx460_GPUZ.mp4"},\
 })
 
 # side by side 1060s
@@ -362,6 +362,7 @@ configs["episodes"].append(\
 { "title": "but it does not",\
 "isChapter" : False,\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "07:40.5" ),  "volume" : 0.999, "padAudio" : 0.05 },\
+"video" : "gtx1050_rx460_olx.mkv"\
 })
 
 configs["episodes"].append(\
@@ -375,8 +376,7 @@ configs["episodes"].append(\
 { "title": "GTX 670",\
 "isChapter" : False,\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "08:05.2" ),  "volume" : 0.999, "padAudio" : 0.05 },\
-"video" : {"file":"breel_gtx1060_3G_RX570_2_barred.mp4"},\
-"overlay" : { "image" : {"file" : "rx570_gamesOverlays.png"} }, \
+"video" : {"file":"breel_GTX670_inGrass_barred.mp4"},\
 })
 
 configs["episodes"].append(\
