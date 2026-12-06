@@ -151,7 +151,7 @@ configs["episodes"].append( { "title": "Marvel - both",\
 "video" : {"file":"Marvel-Win64-Shipping_2025_03_15_07_57_44_978-converted.mp4"}\
 })
 
-scriptedvided.addEpisodeWithTextOverlay(episodes, { "title": "Cyberpunk 2077",\
+configs["episodes"].append( { "title": "Cyberpunk 2077",\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "02:19.2" ), "padAudio" : 0.05 },\
 "overlay" : {"benchmark" : {"settings" : "1280x720, low settings, no FSR", } }, \
 "video" : {"file":"Cyberpunk2077_2025_04_03_16_20_09_728-converted.mp4"}\
