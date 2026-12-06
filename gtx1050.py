@@ -196,7 +196,7 @@ configs["episodes"].append( { "title": "Fortnite - both",\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "03:20.5" ), "padAudio" : 0.05 },\
 "isChapter" : False,\
 "overlay" : { "image" : {"file" : "Fortnite.png"} }, \
-"video" : {"file":"gtx1050_fortnite.mkv". "start" : "00:00"},\
+"video" : {"file":"gtx1050_fortnite.mkv", "start" : "00:00"},\
 })
 
 scriptedvided.addEpisodeWithTextOverlay(episodes, { "title": "Control",\
