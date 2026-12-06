@@ -330,7 +330,7 @@ configs["episodes"].append( { "title": "Finals - both",\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "04:11.5" ), "padAudio" : 0.05 },\
 "isChapter" : False,\
 "overlay" : { "image" : {"file" : "The Finals.png"} }, \
-"video" : {"file":"Discovery_2025_03_15_22_55_07_819.mp4"},\
+"video" : "gtx1050-thefinals-900p.mkv"\
 })
 
 ####################### end of gaming section ###############################
