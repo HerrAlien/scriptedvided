@@ -84,7 +84,7 @@ configs["episodes"].append( { "title": "both cards broll",\
 # both GPUZ
 configs["episodes"].append( { "title": "The GPUs",\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "00:46" ), "volume" : 0.999, "padAudio" : 0.05 },\
-"video" : {"file":"breel_gtx1050_rx460_barred.mp4"},\
+"video" : {"file":"both gpuz"},\
 })
 
 # side by side 1060s
@@ -138,8 +138,8 @@ scriptedvided.addEpisodeWithTextOverlay(episodes, { "title": "Marvel Rivals",\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "01:50.1" ), "padAudio" : 0.05 },\
 "overlay" : { \
     "text" : [sv_ffutils.ffmpegSafeString("lowest settings"),\
-              scriptedvided.r6sText(' ' , -1 , -1  ),\
-              scriptedvided.r6sText(' ' , -1 , -1  ),\
+              scriptedvided.r6sText('1920x1080' , 25 , 15  ),\
+              scriptedvided.r6sText('1280x720' , 40 , 25  ),\
 ]}, \
 "video" : {"file":"Marvel-Win64-Shipping_2025_03_15_07_57_44_978-converted.mp4"}\
 })
@@ -153,11 +153,7 @@ configs["episodes"].append( { "title": "Marvel - both",\
 
 scriptedvided.addEpisodeWithTextOverlay(episodes, { "title": "Cyberpunk 2077",\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "02:19.2" ), "padAudio" : 0.05 },\
-"overlay" : { \
-    "text" : [sv_ffutils.ffmpegSafeString("high settings"),\
-              scriptedvided.r6sText(' ' , -1 , -1  ),\
-              scriptedvided.r6sText(' ' , -1 , -1  ),\
-]}, \
+"overlay" : {"benchmark" : {"settings" : "1280x720, low settings, no FSR", } }, \
 "video" : {"file":"Cyberpunk2077_2025_04_03_16_20_09_728-converted.mp4"}\
 })
 
@@ -172,9 +168,8 @@ scriptedvided.addEpisodeWithTextOverlay(episodes, { "title": "ARC Raiders",\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "02:46.3" ), "padAudio" : 0.05 },\
 "overlay" : { \
     "text" : [sv_ffutils.ffmpegSafeString("low settings"),\
-              scriptedvided.r6sText(' ' , -1 , -1  ),\
-              scriptedvided.r6sText(' ' , -1 , -1  ),\
-              scriptedvided.r6sText(' ' , -1 , -1  ),\
+              scriptedvided.r6sText('1280x720, DX12' , 75 , 56  ),\
+              scriptedvided.r6sText('1280x720, DX11' , 68 , 10  ),\
 ]}, \
 "video" : "GTX1050_PioneerGame_2026_08_02_17_16_08_861.mp4"\
 })
@@ -189,10 +184,10 @@ configs["episodes"].append( { "title": "ARC - both",\
 scriptedvided.addEpisodeWithTextOverlay(episodes, { "title": "Fortnite",\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "03:13.8" ), "padAudio" : 0.05 },\
 "overlay" : { \
-    "text" : [sv_ffutils.ffmpegSafeString("DX12 mode, medium settings"),\
-              scriptedvided.r6sText(' ' , -1 , -1  ),\
-              scriptedvided.r6sText(' ' , -1 , -1  ),\
-              scriptedvided.r6sText(' ' , -1 , -1  ),\
+    "text" : [sv_ffutils.ffmpegSafeString("Performance mode, FAR view distance"),\
+              scriptedvided.r6sText('1920x1080' , 129 , 95  ),\
+              scriptedvided.r6sText('1600x900' , 164 , 117  ),\
+              scriptedvided.r6sText('1280x720' , 214 , 145  ),\
 ]}, \
 "video" : "gtx1050_fortnite.mkv"\
 })
@@ -201,12 +196,16 @@ configs["episodes"].append( { "title": "Fortnite - both",\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "03:20.5" ), "padAudio" : 0.05 },\
 "isChapter" : False,\
 "overlay" : { "image" : {"file" : "Fortnite.png"} }, \
-"video" : {"file":"stock-fortnite-performance.mkv"},\
+"video" : {"file":"gtx1050_fortnite.mkv". "start" : "00:00"},\
 })
 
-configs["episodes"].append(  { "title": "Control",\
+scriptedvided.addEpisodeWithTextOverlay(episodes, { "title": "Control",\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "03:36.9" ), "padAudio" : 0.05 },\
-"overlay" : {"benchmark" : {"settings" : "1920x1080, high settings" } },\
+"overlay" : { \
+    "text" : [sv_ffutils.ffmpegSafeString("lowest settings"),\
+              scriptedvided.r6sText('1920x1080' , 46 , 35  ),\
+              scriptedvided.r6sText('1280x720' , 80 , 65  ),\
+]}, \
 "video" : {"file":"rx580_Control_DX11_2024_07_27_22_47_25_351-converted.mp4"}\
 })
 
@@ -220,14 +219,14 @@ configs["episodes"].append( { "title": "Control - both",\
 configs["episodes"].append( { "title": "Doom Eternal ",\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "04:02.9" ), "padAudio" : 0.05 },\
 "video" : "gtx1050-doometernal.mkv",\
-"overlay" : {"benchmark" : {"settings" : "1920x1080, low settings", } }, \
+"overlay" : {"benchmark" : {"settings" : "1280x720, low settings", } }, \
 })
 
 configs["episodes"].append( { "title": "Doom - both",\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "04:09.4" ), "padAudio" : 0.05 },\
 "isChapter" : False,\
 "overlay" : { "image" : {"file" : "Doom Eternal.png"} }, \
-"video" : {"file":"stock-DoomEternal.mkv"}\
+"video" : {"file":"gtx1050-doometernal.mkv", "start" : "00:05"}\
 })
 
 # single resolution
@@ -235,9 +234,9 @@ scriptedvided.addEpisodeWithTextOverlay(episodes, { "title": "Apex Legends",\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "04:26.6" ), "padAudio" : 0.05 },\
 "overlay" : { \
     "text" : [sv_ffutils.ffmpegSafeString("Low settings"),\
-              scriptedvided.r6sText(' ' , -1 , -1  ),\
-              scriptedvided.r6sText(' ' , -1 , -1  ),\
-              scriptedvided.r6sText(' ' , -1 , -1  ),\
+              scriptedvided.r6sText('1920x1080' , 66 , 48  ),\
+              scriptedvided.r6sText('1600x900' , 82 , 63  ),\
+              scriptedvided.r6sText('1280x720' , 108 , 65  ),\
 ]}, \
 "video" : "gtx1050-apexlegends.mkv"\
 })
@@ -246,31 +245,41 @@ configs["episodes"].append( { "title": "Apex - both",\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "04:37.8" ), "padAudio" : 0.05 },\
 "isChapter" : False,\
 "overlay" : { "image" : {"file" : "Apex Legends.png"} }, \
-"video" : {"file":"stock-ApexLegends-1080p-low.mkv"},\
+"video" : {"file":"gtx1050-apexlegends.mkv", "start" : "00:00"},\
 })
 
-configs["episodes"].append({ "title": "Overwatch 2",\
+scriptedvided.addEpisodeWithTextOverlay(episodes, { "title": "Overwatch 2",\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "04:53.3" ), "padAudio" : 0.05 },\
-"overlay" : { "image" : {"file" : "Overwatch 2.png"} }, \
+"overlay" : { \
+    "text" : [sv_ffutils.ffmpegSafeString("Low settings"),\
+              scriptedvided.r6sText('1920x1080' , 162 , 119  ),\
+              scriptedvided.r6sText('1600x900'  , 220 , 156  ),\
+              scriptedvided.r6sText('1280x720'  , 323 , 245  ),\
+]}, \
 })
 
 configs["episodes"].append( { "title": "Overwatch - both",\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "05:00.4" ), "padAudio" : 0.05 },\
 "isChapter" : False,\
 "overlay" : { "image" : {"file" : "Overwatch2.png"} }, \
-"video" : {"file":""},\
+"video" : {"file":"stock_Overwatch2_training.mp4"},\
 })
 
 configs["episodes"].append(  { "title": "RE4",\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "05:20.8" ), "padAudio" : 0.05 },\
-"overlay" : {"benchmark" : {"settings" : "1920x1080, balanced preset", } }, \
+"overlay" : {"benchmark" : {"settings" : "1280x720, performance preset, no FSR", } }, \
 "video" : "gtx1050-re4.mkv"\
 "overlay" : { "image" : {"file" : "Resident Evil 4.png"} }, \
 })
 
-configs["episodes"].append( { "title": "Counter-Strike 2",\
+scriptedvided.addEpisodeWithTextOverlay(episodes, { "title": "Counter-Strike 2",\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "05:42.2" ), "padAudio" : 0.05 },\
-"overlay" : {"benchmark" : {"settings" : "1920x1080, medium settings, no FSR", } }, \
+"overlay" : { \
+    "text" : [sv_ffutils.ffmpegSafeString("Low settings"),\
+              scriptedvided.r6sText('1920x1080' , 180 , 125  ),\
+              scriptedvided.r6sText('1600x900'  , 185 , 125  ),\
+              scriptedvided.r6sText('1280x720'  , 203 , 124  ),\
+]}, \
 "video":"gtx1050-cs2.mkv"\
 })
 
@@ -284,8 +293,11 @@ configs["episodes"].append( { "title": "CS2 - both",\
 scriptedvided.addEpisodeWithTextOverlay(episodes, { "title": "Borderlands 3",\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "06:14.8" ), "padAudio" : 0.05 },\
 "overlay" : { \
-    "text" : [ scriptedvided.r6sText(' ' , -1 , -1  ),\
-               scriptedvided.r6sText(' ' , -1 , -1  ),\
+    "text" : [ scriptedvided.r6sText('1920x1080, very low' , 61 , 34  ),\
+               scriptedvided.r6sText('1920x1080, low' , 50 , 26  ),\
+               scriptedvided.r6sText('1600x900, low' , 63 , 48  ),\
+               scriptedvided.r6sText('1600x900, medium' , 50 , 38  ),\
+               scriptedvided.r6sText('1280x720, high' , 39 , 29  ),\
 ]}, \
 "video" : "RX570-Borderlands3.mkv"\
 })
@@ -301,16 +313,15 @@ configs["episodes"].append( { "title": "BL3 - both",\
 configs["episodes"].append( { "title": "Shadow of the Tomb Raider",\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "06:44.6" ), "padAudio" : 0.05 },\
 "video" : "SOTTR_gaming_highest.mp4",\
-"overlay" : {"benchmark" : {"settings" : "1920x1080, very high settings" } }, \
+"overlay" : {"benchmark" : {"settings" : "1920x1080, low settings" } }, \
 })
 
 scriptedvided.addEpisodeWithTextOverlay(episodes, { "title": "The Finals",\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "07:01.5" ), "padAudio" : 0.05 },\
 "overlay" : { \
     "text" : [sv_ffutils.ffmpegSafeString("low settings"),\
-              scriptedvided.r6sText(' ' , -1 , -1  ),\
-              scriptedvided.r6sText(' ' , -1 , -1  ),\
-              scriptedvided.r6sText(' ' , -1 , -1  ),\
+              scriptedvided.r6sText('1600x900' , 69 , 49  ),\
+              scriptedvided.r6sText('1280x720' , 95 , 68  ),\
 ]}, \
 "video" : "gtx1050-thefinals-900p.mkv"\
 })
@@ -330,19 +341,21 @@ configs["episodes"].append( { "title": "Finals - both",\
 configs["episodes"].append(\
 { "title": "Conclusions",\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "07:19.4" ),  "volume" : 0.999, "padAudio" : 0.05 },\
-"video" : {"file":""},\
+"video" : {"file":"breel_GTX1050_inGrass_barred.mp4"},\
 })
 
 configs["episodes"].append(\
 { "title": "lower power consumption",\
 "isChapter" : False,\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "07:24.5" ),  "volume" : 0.999, "padAudio" : 0.05 },\
+"video" : "breel_GTX1050_inHand_barred.mp4"\
 })
 
 configs["episodes"].append(\
 { "title": "pricing 1",\
 "isChapter" : False,\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "07:28.8" ),  "volume" : 0.999, "padAudio" : 0.05 },\
+"video" : "breel_gtx1050_rx460_barred.mp4"\
 })
 
 configs["episodes"].append(\
@@ -355,7 +368,7 @@ configs["episodes"].append(\
 { "title": "only if gaming on the side ",\
 "isChapter" : False,\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "07:55.5" ),  "volume" : 0.999, "padAudio" : 0.05 },\
-"overlay" : { "image" : {"file" : "Counter Strike 2.png"} }, \
+"video" : "GTX1050_PioneerGame_2026_08_02_17_16_08_861.mp4"\
 })
 
 configs["episodes"].append(\
