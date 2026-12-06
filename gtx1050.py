@@ -299,7 +299,7 @@ scriptedvided.addEpisodeWithTextOverlay(episodes, { "title": "Borderlands 3",\
                scriptedvided.r6sText('1600x900, medium' , 50 , 38  ),\
                scriptedvided.r6sText('1280x720, high' , 39 , 29  ),\
 ]}, \
-"video" : "RX570-Borderlands3.mkv"\
+"video" : "Borderlands3_2024_05_03_22_58_15_076.mp4",\
 })
 
 configs["episodes"].append( { "title": "BL3 - both",\
