@@ -268,7 +268,7 @@ configs["episodes"].append( { "title": "Overwatch - both",\
 configs["episodes"].append(  { "title": "RE4",\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "05:20.8" ), "padAudio" : 0.05 },\
 "overlay" : {"benchmark" : {"settings" : "1280x720, performance preset, no FSR", } }, \
-"video" : "gtx1050-re4.mkv"\
+"video" : "gtx1050-re4.mkv",\
 "overlay" : { "image" : {"file" : "Resident Evil 4.png"} }, \
 })
 
