@@ -383,7 +383,7 @@ configs["episodes"].append(\
 { "title": "bye",\
 "isChapter" : False,\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "08:14.4" ),  "volume" : 0.999, "padAudio" : 0.05 },\
-"video" : {"file":"breel_autumn_RX570.mp4"},\
+"video" : {"file":"breel_GTX1050_inGrass_barred.mp4"},\
 })
 
 configs["backgroundTrack"] = { "audioTracks" : [ \
@@ -391,7 +391,7 @@ configs["backgroundTrack"] = { "audioTracks" : [ \
 {"file" : "Far Far Away - Ferco _ Free Background Music _ Audio Library Release.mp3", "timestamps" : ("00:33", None ), "destinationTimestamp" : {"title" : "Marvel Rivals", "until" : "Apex - both"}}, \
 {"file" : "Ferco - Inquisitiveness.ogg", "timestamps" : ("01:01", None ), "destinationTimestamp" : {"title" : "Apex - both", "until" : "The Finals"}}, \
 {"file" : "Far Far Away - Ferco _ Free Background Music _ Audio Library Release.mp3", "timestamps" : ("00:33", None ), "destinationTimestamp" : {"title" : "The Finals", "until" : "Conclusions"}}, \
-{"file" : "Inspired - MaikonMusic  Free Background Music  Audio Library Release.mp3", "timestamps" : ("00:10", None ), "destinationTimestamp" : {"title" : "Conclusions", "until" : "EOF"}} ] }
+{"file" : "Inspired - MaikonMusic  Free Background Music  Audio Library Release.mp3", "timestamps" : ("00:10", None ), "destinationTimestamp" : {"title" : "Conclusions", "until" : "EOF"}} ] , "volume" : 0.038 }
 
 ##configs["episodes"].append(\
 ##{ "title": "Blooper",\
