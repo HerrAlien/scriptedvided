@@ -65,7 +65,7 @@ Free Download / Stream: https://alplus.io/inspired
 
 configs["episodes"].append( { "title": "The Sidegrade",\
 "audio" : {"timestamps" : ("00:00", "00:08.9"), "volume" : 0.999, "padAudio" : 0.05 },\
-"video" : {"file":"breel_intro_GTX1050.mp4"},\
+"video" : {"file":"breel_intro_GTX1050.mp4", "start" : "00:03"},\
 })
 # fixed in february
 
@@ -115,7 +115,7 @@ configs["episodes"].append( { "title": "The test system",\
               "'GPU\: Sapphire RX 570'",\
     ]\
 }, \
-"video" : {"file":"breel_autumn_RX570.mp4"},\
+"video" : {"file" : "test_system_RX580.mp4" }\
 })
 
 
