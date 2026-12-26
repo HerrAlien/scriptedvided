@@ -72,7 +72,7 @@ configs["episodes"].append(\
 { "title": "vcore topo",\
 "isChapter" : False,\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "00:23.9"), "volume" : 0.999, "padAudio" : 0.05 },\
-"video" : {"file" : ""},\
+"video" : {"file" : "MSI_B350M_ProVdPlus_VRM_Core.mp4", "start" : "00:07"},\
 "overlay" : { "image" : {"file" : "vcore.png" } }, \
 })
 
