@@ -73,7 +73,6 @@ configs["episodes"].append(\
 "isChapter" : False,\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "00:23.9"), "volume" : 0.999, "padAudio" : 0.05 },\
 "video" : {"file" : "MSI_B350M_ProVdPlus_VRM_Core.mp4", "start" : "00:07"},\
-"overlay" : { "image" : {"file" : "vcore.png" } }, \
 })
 
 configs["episodes"].append(\
@@ -143,8 +142,8 @@ configs["episodes"].append(\
 { "title": "x1 slots covered by GPU",\
 "isChapter" : False,\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "01:44.1"), "volume" : 0.999, "padAudio" : 0.05 },\
-"video" : {"file" : "MSI-B350mProVD-Plus-Slots.MP4"},\
-"overlay" : { "image" : {"file" : "pciex1.png" } }, \
+"video" : {"file" : "1xslot_vs_GPU.mp4"},\
+"overlay" : { "image" : {"file" : "1xslot_vs_GPU.png" } }, \
 })
 
 # overlays, overlays ... 
