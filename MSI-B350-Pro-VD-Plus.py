@@ -278,8 +278,8 @@ configs["episodes"].append(\
 configs["episodes"].append(\
 { "title": "Audio sample",\
 "isChapter" : False,\
-"audio" : {"timestamps" : ("back", "03:20.5" ), "volume" : 0.001, "padAudio" : 0.05 },\
-"video" : {"file" : ""},\
+"audio" : {"timestamps" : ("03:08.5", "03:20.5" ), "volume" : 0.001, "padAudio" : 0.05 },\
+"video" : {"file" : "B350M-Pro-VD-Plus-audio.mkv"},\
 })
 
 # EC spi chip first
@@ -378,7 +378,7 @@ configs["episodes"].append(\
 { "title": "r5 3600 or 5600 or",\
 "isChapter" : False,\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "05:13.5"), "volume" : 0.999, "padAudio" : 0.05 },\
-"video" : {"file" : ""},\
+"video" : {"file" : "fan_curve_editor_ryzens.mp4"},\
 })
 
 configs["episodes"].append(\
@@ -406,7 +406,7 @@ configs["episodes"].append(\
 configs["episodes"].append(\
 { "title": "Conclusions",\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "05:39.1"), "volume" : 0.999, "padAudio" : 0.05 },\
-"video" : {"file" : ""},\
+"video" : {"file" : "overview_and_ryzens.mp4"},\
 })
 
 configs["episodes"].append(\
@@ -421,21 +421,21 @@ configs["episodes"].append(\
 { "title": "SIDE BY SIDE WITH ASROCK",\
 "isChapter" : False,\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "05:577"), "volume" : 0.999, "padAudio" : 0.05 },\
-"video" : {"file" : ""},\
+"video" : {"file" : "asrock_vs_MsiB350mProVdPlus.mp4"},\
 })
 
 configs["episodes"].append(\
 { "title": "SATA ssd",\
 "isChapter" : False,\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "06:02.4"), "volume" : 0.999, "padAudio" : 0.05 },\
-"video" : {"file" : ""},\
+"video" : {"file" : "R7_2700_testSystemComplete.mp4"},\
 })
 
 configs["episodes"].append(\
 { "title": "ssd prices",\
 "isChapter" : False,\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "06:06.9"), "volume" : 0.999, "padAudio" : 0.05 },\
-"video" : {"file" : ""},\
+"video" : {"file" : "SSD_prices.mkv"},\
 })
 
 configs["episodes"].append(\
@@ -456,7 +456,7 @@ configs["episodes"].append(\
 { "title": "lowball",\
 "isChapter" : False,\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "06:31.5"), "volume" : 0.999, "padAudio" : 0.05 },\
-"video" : {"file" : ""},\
+"video" : {"file" : "MSI-B350mProVD-Plus-Overview.MP4"},\
 })
 
 configs["episodes"].append(\
