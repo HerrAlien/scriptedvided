@@ -134,7 +134,6 @@ configs["episodes"].append(\
 "isChapter" : False,\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "01:34.3"), "volume" : 0.999, "padAudio" : 0.05 },\
 "video" : {"file" : "MSI-B350mProVD-Plus-Slots.MP4"},\
-"overlay" : { "image" : {"file" : "pciex16.png" } }, \
 })
 
 ##Needs overlays:s:
