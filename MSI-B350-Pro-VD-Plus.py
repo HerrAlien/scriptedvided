@@ -241,6 +241,7 @@ configs["episodes"].append(\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "02:58.2"), "volume" : 0.999, "padAudio" : 0.05 },\
 "video" : {"file" : "MSI-B350mProVD-Plus-IO.MP4"},\
 "isChapter" : False,\
+"overlay" : { "image" : {"file" : "ps2.png" } }, \
 }) # maybe an overlay with the DVI-D to HDMI adapter?
 
 
@@ -249,6 +250,7 @@ configs["episodes"].append(\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "03:04.9"), "volume" : 0.999, "padAudio" : 0.05 },\
 "video" : {"file" : "MSI-B350mProVD-Plus-IO.MP4"},\
 "isChapter" : False,\
+"overlay" : { "image" : {"file" : "dvi.png" } }, \
 }) # maybe an overlay with the DVI-D to HDMI adapter?
 
 configs["episodes"].append(\
@@ -256,6 +258,7 @@ configs["episodes"].append(\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "03:10.7"), "volume" : 0.999, "padAudio" : 0.05 },\
 "video" : {"file" : "MSI-B350mProVD-Plus-IO.MP4"},\
 "isChapter" : False,\
+"overlay" : { "image" : {"file" : "vga.png" } }, \
 })
 
 configs["episodes"].append(\
@@ -263,6 +266,7 @@ configs["episodes"].append(\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "03:13.9"), "volume" : 0.999, "padAudio" : 0.05 },\
 "video" : {"file" : "MSI-B350mProVD-Plus-IO.MP4"},\
 "isChapter" : False,\
+"overlay" : { "image" : {"file" : "lan-usb.png" } }, \
 })
 
 configs["episodes"].append(\
@@ -270,6 +274,7 @@ configs["episodes"].append(\
 "audio" : {"timestamps" : (scriptedvided.nextTS(configs), "03:20.5"), "volume" : 0.999, "padAudio" : 0.05 },\
 "video" : {"file" : "MSI-B350mProVD-Plus-IO.MP4"},\
 "isChapter" : False,\
+"overlay" : { "image" : {"file" : "audio.png" } }, \
 })
 
 
@@ -418,7 +423,7 @@ configs["episodes"].append(\
 configs["episodes"].append(\
 { "title": "SIDE BY SIDE WITH ASROCK",\
 "isChapter" : False,\
-"audio" : {"timestamps" : (scriptedvided.nextTS(configs), "05:577"), "volume" : 0.999, "padAudio" : 0.05 },\
+"audio" : {"timestamps" : (scriptedvided.nextTS(configs), "05:57.7"), "volume" : 0.999, "padAudio" : 0.05 },\
 "video" : {"file" : "asrock_vs_MsiB350mProVdPlus.mp4"},\
 })
 
